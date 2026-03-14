@@ -1,0 +1,15 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-service
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/Sureshcheemala/assessment-5-config-server
+          clone-on-start: true
+
+
+  
